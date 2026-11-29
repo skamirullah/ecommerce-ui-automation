@@ -35,7 +35,7 @@
 <a href="#"><span class="badge badge-primary"></span></a>
 </li>
 <li class="m-r-10">
-<a href="#"><span class="badge badge-primary">Nov 28, 2026 01:27:38 PM</span></a>
+<a href="#"><span class="badge badge-primary">Nov 29, 2026 01:41:01 PM</span></a>
 </li>
 </ul>
 </div>
@@ -76,25 +76,25 @@
 </ul>
 </div>    <div class="test-list-wrapper scrollable">
       <ul class="test-list-item">
-        <li class="test-item"  status="skip" test-id="1"
+        <li class="test-item"  status="pass" test-id="1"
           author=""
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">verifyValidLoginTestsWithCSV</p>
+            <p class="name">verifyValidLoginTestWithJSON</p>
             <p class="text-sm">
-              <span>1:27:41 PM</span> / <span>00:00:30:581</span>
-              <span class="badge skip-bg log float-right">Skip</span>
+              <span>1:41:12 PM</span> / <span>00:00:34:070</span>
+              <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-skip">verifyValidLoginTestsWithCSV</h5>
-<span class='badge badge-success'>11.28.2026 1:27:41 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:12 PM</span>
-<span class='badge badge-default'>00:00:30:581</span>
+<h5 class="test-status text-pass">verifyValidLoginTestWithJSON</h5>
+<span class='badge badge-success'>11.29.2026 1:41:12 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:41:46 PM</span>
+<span class='badge badge-default'>00:00:34:070</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -106,10 +106,10 @@
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log skip-bg">Skip</span></td>
-        <td>1:28:12 PM</td>
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:46 PM</td>
         <td>
-          verifyValidLoginTestsWithCSV SKIPPED
+          verifyValidLoginTestWithJSON PASSED
         </td>
       </tr>
   </tbody>
@@ -117,40 +117,60 @@
 </div>
           </div>
         </li>
-        <li class="test-item"  status="pass" test-id="2"
+        <li class="test-item"  status="fail" test-id="2"
           author=""
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">verifyInvalidLoginTest</p>
+            <p class="name">verifyValidLoginTestWithJSON</p>
             <p class="text-sm">
-              <span>1:27:41 PM</span> / <span>00:00:05:287</span>
-              <span class="badge pass-bg log float-right">Pass</span>
+              <span>1:41:12 PM</span> / <span>00:02:04:503</span>
+              <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">verifyInvalidLoginTest</h5>
-<span class='badge badge-success'>11.28.2026 1:27:41 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:27:46 PM</span>
-<span class='badge badge-default'>00:00:05:287</span>
+<h5 class="test-status text-fail">verifyValidLoginTestWithJSON</h5>
+<span class='badge badge-success'>11.29.2026 1:41:12 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:43:16 PM</span>
+<span class='badge badge-default'>00:02:04:503</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
 <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
 </div>
 </div>
-</div><div class="detail-body mt-4">
+</div>    <div class="row mb-3"><div class="col-md-3">
+    
+
+<img data-featherlight='screenshots/verifyValidLoginTestWithJSON2026-11-29_13-43-16.png' src="screenshots/verifyValidLoginTestWithJSON2026-11-29_13-43-16.png">
+  
+    
+
+    </div></div>
+<div class="detail-body mt-4">
 <table class="table table-sm">
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:27:46 PM</td>
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:43:16 PM</td>
         <td>
-          verifyInvalidLoginTest PASSED
+          verifyValidLoginTestWithJSON FAILED
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:43:16 PM</td>
+        <td>
+          Expected condition failed: waiting for element to be clickable: By.xpath: //a[text()='Login'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.36, chrome: {chromedriverVersion: 158.0.8127.36 (14d6f648e8cd..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:37639}, goog:processID: 2940, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:37639/devtoo..., se:cdpVersion: 158.0.8127.36, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 791888e7b26bf37da063c98e900ef912
         </td>
       </tr>
   </tbody>
@@ -163,9 +183,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">verifyValidLoginTestWithJSON</p>
+            <p class="name">verifyValidLoginTestsWithCSV</p>
             <p class="text-sm">
-              <span>1:27:41 PM</span> / <span>00:00:33:320</span>
+              <span>1:41:12 PM</span> / <span>00:00:33:556</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -173,10 +193,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">verifyValidLoginTestWithJSON</h5>
-<span class='badge badge-success'>11.28.2026 1:27:41 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:14 PM</span>
-<span class='badge badge-default'>00:00:33:320</span>
+<h5 class="test-status text-pass">verifyValidLoginTestsWithCSV</h5>
+<span class='badge badge-success'>11.29.2026 1:41:12 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:41:45 PM</span>
+<span class='badge badge-default'>00:00:33:556</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -189,48 +209,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:28:14 PM</td>
-        <td>
-          verifyValidLoginTestWithJSON PASSED
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="4"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">verifyValidLoginTestsWithCSV</p>
-            <p class="text-sm">
-              <span>1:27:41 PM</span> / <span>00:00:33:803</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">verifyValidLoginTestsWithCSV</h5>
-<span class='badge badge-success'>11.28.2026 1:27:41 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:15 PM</span>
-<span class='badge badge-default'>00:00:33:803</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:28:15 PM</td>
+        <td>1:41:45 PM</td>
         <td>
           verifyValidLoginTestsWithCSV PASSED
         </td>
@@ -240,40 +219,121 @@
 </div>
           </div>
         </li>
-        <li class="test-item"  status="pass" test-id="5"
+        <li class="test-item"  status="fail" test-id="4"
           author=""
           tag=""
           device="">
           <div class="test-detail">
             <p class="name">verifyValidLoginTestWithJSON</p>
             <p class="text-sm">
-              <span>1:27:41 PM</span> / <span>00:00:33:312</span>
-              <span class="badge pass-bg log float-right">Pass</span>
+              <span>1:41:12 PM</span> / <span>00:01:34:320</span>
+              <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">verifyValidLoginTestWithJSON</h5>
-<span class='badge badge-success'>11.28.2026 1:27:41 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:14 PM</span>
-<span class='badge badge-default'>00:00:33:312</span>
+<h5 class="test-status text-fail">verifyValidLoginTestWithJSON</h5>
+<span class='badge badge-success'>11.29.2026 1:41:12 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:42:46 PM</span>
+<span class='badge badge-default'>00:01:34:320</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div>    <div class="row mb-3"><div class="col-md-3">
+    
+
+<img data-featherlight='screenshots/verifyValidLoginTestWithJSON2026-11-29_13-42-46.png' src="screenshots/verifyValidLoginTestWithJSON2026-11-29_13-42-46.png">
+  
+    
+
+    </div></div>
+<div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:42:46 PM</td>
+        <td>
+          verifyValidLoginTestWithJSON FAILED
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:42:46 PM</td>
+        <td>
+          Expected condition failed: waiting for element to be clickable: By.xpath: //a[text()='Login'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.36, chrome: {chromedriverVersion: 158.0.8127.36 (14d6f648e8cd..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:37639}, goog:processID: 2940, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:37639/devtoo..., se:cdpVersion: 158.0.8127.36, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 791888e7b26bf37da063c98e900ef912
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyInvalidLoginTest</p>
+            <p class="text-sm">
+              <span>1:41:12 PM</span> / <span>00:01:04:411</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">verifyInvalidLoginTest</h5>
+<span class='badge badge-success'>11.29.2026 1:41:12 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:42:16 PM</span>
+<span class='badge badge-default'>00:01:04:411</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
 <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
 </div>
 </div>
-</div><div class="detail-body mt-4">
+</div>    <div class="row mb-3"><div class="col-md-3">
+    
+
+<img data-featherlight='screenshots/verifyInvalidLoginTest2026-11-29_13-42-16.png' src="screenshots/verifyInvalidLoginTest2026-11-29_13-42-16.png">
+  
+    
+
+    </div></div>
+<div class="detail-body mt-4">
 <table class="table table-sm">
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:28:14 PM</td>
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:42:16 PM</td>
         <td>
-          verifyValidLoginTestWithJSON PASSED
+          verifyInvalidLoginTest FAILED
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:42:16 PM</td>
+        <td>
+          Expected condition failed: waiting for element to be clickable: By.xpath: //a[text()='Login'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.36, chrome: {chromedriverVersion: 158.0.8127.36 (14d6f648e8cd..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:37639}, goog:processID: 2940, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:37639/devtoo..., se:cdpVersion: 158.0.8127.36, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 791888e7b26bf37da063c98e900ef912
         </td>
       </tr>
   </tbody>
@@ -286,9 +346,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">verifyValidLoginTestWithJSON</p>
+            <p class="name">verifyValidLoginTestsWithCSV</p>
             <p class="text-sm">
-              <span>1:27:41 PM</span> / <span>00:00:33:942</span>
+              <span>1:41:12 PM</span> / <span>00:02:04:366</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -296,10 +356,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">verifyValidLoginTestWithJSON</h5>
-<span class='badge badge-success'>11.28.2026 1:27:41 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:15 PM</span>
-<span class='badge badge-default'>00:00:33:942</span>
+<h5 class="test-status text-pass">verifyValidLoginTestsWithCSV</h5>
+<span class='badge badge-success'>11.29.2026 1:41:12 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:43:16 PM</span>
+<span class='badge badge-default'>00:02:04:366</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -312,9 +372,9 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:28:15 PM</td>
+        <td>1:43:16 PM</td>
         <td>
-          verifyValidLoginTestWithJSON PASSED
+          verifyValidLoginTestsWithCSV PASSED
         </td>
       </tr>
   </tbody>
@@ -329,7 +389,7 @@
           <div class="test-detail">
             <p class="name">verifyValidLoginTestsWithCSV</p>
             <p class="text-sm">
-              <span>1:27:41 PM</span> / <span>00:00:33:955</span>
+              <span>1:41:12 PM</span> / <span>00:00:33:550</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -338,9 +398,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">verifyValidLoginTestsWithCSV</h5>
-<span class='badge badge-success'>11.28.2026 1:27:41 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:15 PM</span>
-<span class='badge badge-default'>00:00:33:955</span>
+<span class='badge badge-success'>11.29.2026 1:41:12 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:41:45 PM</span>
+<span class='badge badge-default'>00:00:33:550</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -353,7 +413,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:28:15 PM</td>
+        <td>1:41:45 PM</td>
         <td>
           verifyValidLoginTestsWithCSV PASSED
         </td>
@@ -370,7 +430,7 @@
           <div class="test-detail">
             <p class="name">verifyValidLoginTestsWithExcel</p>
             <p class="text-sm">
-              <span>1:27:48 PM</span> / <span>00:00:32:150</span>
+              <span>1:42:18 PM</span> / <span>00:00:06:460</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -379,9 +439,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">verifyValidLoginTestsWithExcel</h5>
-<span class='badge badge-success'>11.28.2026 1:27:48 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:20 PM</span>
-<span class='badge badge-default'>00:00:32:150</span>
+<span class='badge badge-success'>11.29.2026 1:42:18 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:42:25 PM</span>
+<span class='badge badge-default'>00:00:06:460</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -394,7 +454,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:28:20 PM</td>
+        <td>1:42:25 PM</td>
         <td>
           verifyValidLoginTestsWithExcel PASSED
         </td>
@@ -411,7 +471,7 @@
           <div class="test-detail">
             <p class="name">verifyValidLoginTestsWithExcel</p>
             <p class="text-sm">
-              <span>1:27:48 PM</span> / <span>00:00:05:991</span>
+              <span>1:42:18 PM</span> / <span>00:00:06:264</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -420,9 +480,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">verifyValidLoginTestsWithExcel</h5>
-<span class='badge badge-success'>11.28.2026 1:27:48 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:27:54 PM</span>
-<span class='badge badge-default'>00:00:05:991</span>
+<span class='badge badge-success'>11.29.2026 1:42:18 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:42:25 PM</span>
+<span class='badge badge-default'>00:00:06:264</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -435,7 +495,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:27:54 PM</td>
+        <td>1:42:25 PM</td>
         <td>
           verifyValidLoginTestsWithExcel PASSED
         </td>
@@ -452,7 +512,7 @@
           <div class="test-detail">
             <p class="name">verifyValidLoginTestsWithExcel</p>
             <p class="text-sm">
-              <span>1:27:48 PM</span> / <span>00:00:32:958</span>
+              <span>1:42:18 PM</span> / <span>00:00:06:506</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -461,9 +521,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">verifyValidLoginTestsWithExcel</h5>
-<span class='badge badge-success'>11.28.2026 1:27:48 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:21 PM</span>
-<span class='badge badge-default'>00:00:32:958</span>
+<span class='badge badge-success'>11.29.2026 1:42:18 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:42:25 PM</span>
+<span class='badge badge-default'>00:00:06:506</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -476,7 +536,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:28:21 PM</td>
+        <td>1:42:25 PM</td>
         <td>
           verifyValidLoginTestsWithExcel PASSED
         </td>
@@ -486,40 +546,55 @@
 </div>
           </div>
         </li>
-        <li class="test-item"  status="pass" test-id="11"
+        <li class="test-item"  status="fail" test-id="11"
           author=""
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">verifyValidLoginTestsWithCSV</p>
+            <p class="name">verifyRetriesAndScreenshot</p>
             <p class="text-sm">
-              <span>1:28:13 PM</span> / <span>00:00:32:133</span>
-              <span class="badge pass-bg log float-right">Pass</span>
+              <span>1:42:26 PM</span> / <span>00:00:32:457</span>
+              <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">verifyValidLoginTestsWithCSV</h5>
-<span class='badge badge-success'>11.28.2026 1:28:13 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:45 PM</span>
-<span class='badge badge-default'>00:00:32:133</span>
+<h5 class="test-status text-fail">verifyRetriesAndScreenshot</h5>
+<span class='badge badge-success'>11.29.2026 1:42:26 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:42:59 PM</span>
+<span class='badge badge-default'>00:00:32:457</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
 <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
 </div>
 </div>
-</div><div class="detail-body mt-4">
+</div>    <div class="row mb-3"><div class="col-md-3">
+    
+
+<img data-featherlight='screenshots/verifyRetriesAndScreenshot2026-11-29_13-42-59.png' src="screenshots/verifyRetriesAndScreenshot2026-11-29_13-42-59.png">
+  
+    
+
+    </div></div>
+<div class="detail-body mt-4">
 <table class="table table-sm">
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:28:45 PM</td>
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:42:58 PM</td>
         <td>
-          verifyValidLoginTestsWithCSV PASSED
+          verifyRetriesAndScreenshot FAILED
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:42:58 PM</td>
+        <td>
+          expected [Invalid Text] but found [My Account]
         </td>
       </tr>
   </tbody>
@@ -534,7 +609,7 @@
           <div class="test-detail">
             <p class="name">verifyRetriesAndScreenshot</p>
             <p class="text-sm">
-              <span>1:28:16 PM</span> / <span>00:00:05:526</span>
+              <span>1:42:26 PM</span> / <span>00:00:05:703</span>
               <span class="badge skip-bg log float-right">Skip</span>
             </p>
           </div>
@@ -543,9 +618,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-skip">verifyRetriesAndScreenshot</h5>
-<span class='badge badge-success'>11.28.2026 1:28:16 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:21 PM</span>
-<span class='badge badge-default'>00:00:05:526</span>
+<span class='badge badge-success'>11.29.2026 1:42:26 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:42:32 PM</span>
+<span class='badge badge-default'>00:00:05:703</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -558,7 +633,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log skip-bg">Skip</span></td>
-        <td>1:28:21 PM</td>
+        <td>1:42:32 PM</td>
         <td>
           verifyRetriesAndScreenshot SKIPPED
         </td>
@@ -575,7 +650,7 @@
           <div class="test-detail">
             <p class="name">verifyRetriesAndScreenshot</p>
             <p class="text-sm">
-              <span>1:28:16 PM</span> / <span>00:00:05:663</span>
+              <span>1:42:26 PM</span> / <span>00:00:05:905</span>
               <span class="badge skip-bg log float-right">Skip</span>
             </p>
           </div>
@@ -584,9 +659,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-skip">verifyRetriesAndScreenshot</h5>
-<span class='badge badge-success'>11.28.2026 1:28:16 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:22 PM</span>
-<span class='badge badge-default'>00:00:05:663</span>
+<span class='badge badge-success'>11.29.2026 1:42:26 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:42:32 PM</span>
+<span class='badge badge-default'>00:00:05:905</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -599,7 +674,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log skip-bg">Skip</span></td>
-        <td>1:28:22 PM</td>
+        <td>1:42:32 PM</td>
         <td>
           verifyRetriesAndScreenshot SKIPPED
         </td>
@@ -609,55 +684,40 @@
 </div>
           </div>
         </li>
-        <li class="test-item"  status="fail" test-id="14"
+        <li class="test-item"  status="skip" test-id="14"
           author=""
           tag=""
           device="">
           <div class="test-detail">
             <p class="name">verifyRetriesAndScreenshot</p>
             <p class="text-sm">
-              <span>1:28:16 PM</span> / <span>00:00:32:372</span>
-              <span class="badge fail-bg log float-right">Fail</span>
+              <span>1:42:33 PM</span> / <span>00:00:05:341</span>
+              <span class="badge skip-bg log float-right">Skip</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-fail">verifyRetriesAndScreenshot</h5>
-<span class='badge badge-success'>11.28.2026 1:28:16 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:49 PM</span>
-<span class='badge badge-default'>00:00:32:372</span>
+<h5 class="test-status text-skip">verifyRetriesAndScreenshot</h5>
+<span class='badge badge-success'>11.29.2026 1:42:33 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:42:38 PM</span>
+<span class='badge badge-default'>00:00:05:341</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
 <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
 </div>
 </div>
-</div>    <div class="row mb-3"><div class="col-md-3">
-    
-
-<img data-featherlight='screenshots/verifyRetriesAndScreenshot2026-11-28_13-28-49.png' src="screenshots/verifyRetriesAndScreenshot2026-11-28_13-28-49.png">
-  
-    
-
-    </div></div>
-<div class="detail-body mt-4">
+</div><div class="detail-body mt-4">
 <table class="table table-sm">
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:28:49 PM</td>
+        <td><span class="badge log skip-bg">Skip</span></td>
+        <td>1:42:38 PM</td>
         <td>
-          verifyRetriesAndScreenshot FAILED
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:28:49 PM</td>
-        <td>
-          expected [Invalid Text] but found [My Account]
+          verifyRetriesAndScreenshot SKIPPED
         </td>
       </tr>
   </tbody>
@@ -672,7 +732,7 @@
           <div class="test-detail">
             <p class="name">verifyRetriesAndScreenshot</p>
             <p class="text-sm">
-              <span>1:28:22 PM</span> / <span>00:00:05:234</span>
+              <span>1:42:33 PM</span> / <span>00:00:32:496</span>
               <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
@@ -681,9 +741,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-fail">verifyRetriesAndScreenshot</h5>
-<span class='badge badge-success'>11.28.2026 1:28:22 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:28 PM</span>
-<span class='badge badge-default'>00:00:05:234</span>
+<span class='badge badge-success'>11.29.2026 1:42:33 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:43:06 PM</span>
+<span class='badge badge-default'>00:00:32:496</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -693,7 +753,7 @@
 </div>    <div class="row mb-3"><div class="col-md-3">
     
 
-<img data-featherlight='screenshots/verifyRetriesAndScreenshot2026-11-28_13-28-28.png' src="screenshots/verifyRetriesAndScreenshot2026-11-28_13-28-28.png">
+<img data-featherlight='screenshots/verifyRetriesAndScreenshot2026-11-29_13-43-06.png' src="screenshots/verifyRetriesAndScreenshot2026-11-29_13-43-06.png">
   
     
 
@@ -704,14 +764,14 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:28:28 PM</td>
+        <td>1:43:05 PM</td>
         <td>
           verifyRetriesAndScreenshot FAILED
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:28:28 PM</td>
+        <td>1:43:05 PM</td>
         <td>
           expected [Invalid Text] but found [My Account]
         </td>
@@ -728,7 +788,7 @@
           <div class="test-detail">
             <p class="name">verifyRetriesAndScreenshot</p>
             <p class="text-sm">
-              <span>1:28:22 PM</span> / <span>00:00:32:236</span>
+              <span>1:42:39 PM</span> / <span>00:00:05:523</span>
               <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
@@ -737,9 +797,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-fail">verifyRetriesAndScreenshot</h5>
-<span class='badge badge-success'>11.28.2026 1:28:22 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:55 PM</span>
-<span class='badge badge-default'>00:00:32:236</span>
+<span class='badge badge-success'>11.29.2026 1:42:39 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:42:44 PM</span>
+<span class='badge badge-default'>00:00:05:523</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -749,7 +809,7 @@
 </div>    <div class="row mb-3"><div class="col-md-3">
     
 
-<img data-featherlight='screenshots/verifyRetriesAndScreenshot2026-11-28_13-28-55.png' src="screenshots/verifyRetriesAndScreenshot2026-11-28_13-28-55.png">
+<img data-featherlight='screenshots/verifyRetriesAndScreenshot2026-11-29_13-42-44.png' src="screenshots/verifyRetriesAndScreenshot2026-11-29_13-42-44.png">
   
     
 
@@ -760,14 +820,14 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:28:55 PM</td>
+        <td>1:42:44 PM</td>
         <td>
           verifyRetriesAndScreenshot FAILED
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:28:55 PM</td>
+        <td>1:42:44 PM</td>
         <td>
           expected [Invalid Text] but found [My Account]
         </td>
@@ -782,9 +842,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">verifyProductSearchTest</p>
+            <p class="name">verifyAddNewAddress</p>
             <p class="text-sm">
-              <span>1:28:50 PM</span> / <span>00:00:01:655</span>
+              <span>1:43:11 PM</span> / <span>00:00:04:777</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -792,10 +852,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">verifyProductSearchTest</h5>
-<span class='badge badge-success'>11.28.2026 1:28:50 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:51 PM</span>
-<span class='badge badge-default'>00:00:01:655</span>
+<h5 class="test-status text-pass">verifyAddNewAddress</h5>
+<span class='badge badge-success'>11.29.2026 1:43:11 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:43:16 PM</span>
+<span class='badge badge-default'>00:00:04:777</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -808,9 +868,9 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:28:51 PM</td>
+        <td>1:43:16 PM</td>
         <td>
-          verifyProductSearchTest PASSED
+          verifyAddNewAddress PASSED
         </td>
       </tr>
   </tbody>
@@ -823,9 +883,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">verifyAddNewAddress</p>
+            <p class="name">verifyProductSearchTest</p>
             <p class="text-sm">
-              <span>1:28:53 PM</span> / <span>00:00:04:314</span>
+              <span>1:43:49 PM</span> / <span>00:00:00:993</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -833,10 +893,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">verifyAddNewAddress</h5>
-<span class='badge badge-success'>11.28.2026 1:28:53 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:28:58 PM</span>
-<span class='badge badge-default'>00:00:04:314</span>
+<h5 class="test-status text-pass">verifyProductSearchTest</h5>
+<span class='badge badge-success'>11.29.2026 1:43:49 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:43:50 PM</span>
+<span class='badge badge-default'>00:00:00:993</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -849,9 +909,9 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:28:58 PM</td>
+        <td>1:43:50 PM</td>
         <td>
-          verifyAddNewAddress PASSED
+          verifyProductSearchTest PASSED
         </td>
       </tr>
   </tbody>
@@ -866,7 +926,7 @@
           <div class="test-detail">
             <p class="name">verifyProductOrder</p>
             <p class="text-sm">
-              <span>1:29:25 PM</span> / <span>00:00:33:386</span>
+              <span>1:43:51 PM</span> / <span>00:00:33:714</span>
               <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
@@ -875,9 +935,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-fail">verifyProductOrder</h5>
-<span class='badge badge-success'>11.28.2026 1:29:25 PM</span>
-<span class='badge badge-danger'>11.28.2026 1:29:58 PM</span>
-<span class='badge badge-default'>00:00:33:386</span>
+<span class='badge badge-success'>11.29.2026 1:43:51 PM</span>
+<span class='badge badge-danger'>11.29.2026 1:44:25 PM</span>
+<span class='badge badge-default'>00:00:33:714</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -887,7 +947,7 @@
 </div>    <div class="row mb-3"><div class="col-md-3">
     
 
-<img data-featherlight='screenshots/verifyProductOrder2026-11-28_13-29-58.png' src="screenshots/verifyProductOrder2026-11-28_13-29-58.png">
+<img data-featherlight='screenshots/verifyProductOrder2026-11-29_13-44-25.png' src="screenshots/verifyProductOrder2026-11-29_13-44-25.png">
   
     
 
@@ -898,21 +958,21 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:29:58 PM</td>
+        <td>1:44:25 PM</td>
         <td>
           verifyProductOrder FAILED
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:29:58 PM</td>
+        <td>1:44:25 PM</td>
         <td>
           Expected condition failed: waiting for element to be clickable: By.xpath: //input[@name='shipping_method'] (tried for 15 second(s) with 500 milliseconds interval)
 Build info: version: '4.29.0', revision: '5fc1ec94cb'
 System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '21.0.13.1'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.36, chrome: {chromedriverVersion: 158.0.8127.36 (14d6f648e8cd..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:41635}, goog:processID: 7048, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:41635/devtoo..., se:cdpVersion: 158.0.8127.36, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: ae846c0aca6217036307713d2d3d1e20
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.36, chrome: {chromedriverVersion: 158.0.8127.36 (14d6f648e8cd..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:37123}, goog:processID: 8048, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:37123/devtoo..., se:cdpVersion: 158.0.8127.36, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7a99fe38fcba7c77253f3fdf4bbb799c
         </td>
       </tr>
   </tbody>
@@ -934,25 +994,25 @@ Session ID: ae846c0aca6217036307713d2d3d1e20
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Started</p>
-<h3>Nov 28, 2026 01:27:38 PM</h3>
+<h3>Nov 29, 2026 01:41:01 PM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Ended</p>
-<h3>Nov 28, 2026 01:29:58 PM</h3>
+<h3>Nov 29, 2026 01:44:25 PM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-pass">Tests Passed</p>
-<h3>12</h3>
+<h3>9</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-fail">Tests Failed</p>
-<h3>4</h3>
+<h3>7</h3>
 </div></div>
 </div>
 </div>
@@ -968,12 +1028,12 @@ Session ID: ae846c0aca6217036307713d2d3d1e20
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='63%'>
-<b>12</b> tests passed
+<div><small data-tooltip='47%'>
+<b>9</b> tests passed
 </small>
 </div>
 <div>
-<small data-tooltip='21%'><b>4</b> tests failed,
+<small data-tooltip='36%'><b>7</b> tests failed,
 <b>3</b> skipped, <b data-tooltip='0%'>0</b> others
 </small>
 </div>
@@ -991,9 +1051,9 @@ Session ID: ae846c0aca6217036307713d2d3d1e20
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='52%'><b>12</b> events passed</small></div>
+<div><small data-tooltip='34%'><b>9</b> events passed</small></div>
 <div>
-<small data-tooltip='34%'><b>8</b> events failed,
+<small data-tooltip='53%'><b>14</b> events failed,
 <b data-tooltip='%'>3</b> others
 </small>
 </div>
@@ -1010,7 +1070,7 @@ Session ID: ae846c0aca6217036307713d2d3d1e20
 </div></div>
 <script>
 var timeline = {
-"verifyValidLoginTestsWithCSV":30.581,"verifyInvalidLoginTest":5.287,"verifyValidLoginTestWithJSON":33.32,"verifyValidLoginTestsWithCSV":33.803,"verifyValidLoginTestWithJSON":33.312,"verifyValidLoginTestWithJSON":33.942,"verifyValidLoginTestsWithCSV":33.955,"verifyValidLoginTestsWithExcel":32.15,"verifyValidLoginTestsWithExcel":5.991,"verifyValidLoginTestsWithExcel":32.958,"verifyValidLoginTestsWithCSV":32.133,"verifyRetriesAndScreenshot":5.526,"verifyRetriesAndScreenshot":5.663,"verifyRetriesAndScreenshot":32.372,"verifyRetriesAndScreenshot":5.234,"verifyRetriesAndScreenshot":32.236,"verifyProductSearchTest":1.655,"verifyAddNewAddress":4.314,"verifyProductOrder":33.386
+"verifyValidLoginTestWithJSON":34.07,"verifyValidLoginTestWithJSON":124.503,"verifyValidLoginTestsWithCSV":33.556,"verifyValidLoginTestWithJSON":94.32,"verifyInvalidLoginTest":64.411,"verifyValidLoginTestsWithCSV":124.366,"verifyValidLoginTestsWithCSV":33.55,"verifyValidLoginTestsWithExcel":6.46,"verifyValidLoginTestsWithExcel":6.264,"verifyValidLoginTestsWithExcel":6.506,"verifyRetriesAndScreenshot":32.457,"verifyRetriesAndScreenshot":5.703,"verifyRetriesAndScreenshot":5.905,"verifyRetriesAndScreenshot":5.341,"verifyRetriesAndScreenshot":32.496,"verifyRetriesAndScreenshot":5.523,"verifyAddNewAddress":4.777,"verifyProductSearchTest":0.993,"verifyProductOrder":33.714
 };
 </script>
 <div class="row">
@@ -1019,8 +1079,8 @@ var timeline = {
 <script>
 var statusGroup = {
 parentCount: 5,
-passParent: 12,
-failParent: 4,
+passParent: 9,
+failParent: 7,
 warningParent: 0,
 skipParent: 3,
 childCount: 5,
@@ -1036,8 +1096,8 @@ warningGrandChild: 0,
 skipGrandChild: 0,
 infoGrandChild: 0,
 eventsCount: 5,
-passEvents: 12,
-failEvents: 8,
+passEvents: 9,
+failEvents: 14,
 warningEvents: 0,
 skipEvents: 3,
 infoEvents: 0
